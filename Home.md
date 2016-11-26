@@ -1,4 +1,4 @@
-Welcome to the pcraum wiki!
+Dokumentation ist wichtig!!!
 
 # Setup
 * [[Network]]
