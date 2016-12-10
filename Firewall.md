@@ -10,3 +10,5 @@ Die Installation ist soweit selbserklährend. Bei den Netzwerkarten muss man wis
 IPCop kann über ein Webinterface auf der Grünen Schnittelle konfiguriert werden. Am Besten nutzt man also eine VM die mit dem pxe Netzwerk verbunden ist. 
 
 Url: `https://192.168.101.254:8443` Nutzername: `admin`
+
+Jetzt muss der Web-Proxy und der URL-Filter konfiguriert werden.
